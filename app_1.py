@@ -14,3 +14,7 @@ from bs4 import XMLParsedAsHTMLWarning
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
 st.set_page_config(page_title='Rak converter', page_icon='🦞')
+
+st.title("title")
+st.info("description")
+uploaded_file = st.file_uploader("XML file", type=["xml"])
