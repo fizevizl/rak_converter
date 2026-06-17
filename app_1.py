@@ -1,14 +1,9 @@
-import streamlit as st
-import pandas as pd
-import subprocess
-import os
-import urllib.request
-import tarfile
-import platform
-import json
 import warnings
-from pathlib import Path
-from datetime import datetime
+import xml.etree.ElementTree as ET
+from io import BytesIO
+
+import pandas as pd
+import streamlit as st
 from bs4 import XMLParsedAsHTMLWarning
 
 
