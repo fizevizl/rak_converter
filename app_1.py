@@ -13,4 +13,4 @@ from bs4 import XMLParsedAsHTMLWarning
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
-st.set_page_config(page_title='Beer Stat', page_icon='🦞')
+st.set_page_config(page_title='Rak converter', page_icon='🦞')
