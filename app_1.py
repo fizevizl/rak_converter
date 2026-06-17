@@ -41,7 +41,7 @@ if uploaded_file:
             st.warning("No data found.")
             st.stop()
 
-        st.dataframe(df, use_container_width=True)
+        # st.dataframe(df, use_container_width=True)
 
         buf = BytesIO()
         df.to_excel(buf, index=False)
